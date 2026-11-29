@@ -21,7 +21,6 @@
  *  与 strong memory model 相对的
  *  thread1 有可能看到 x.load 在 y.store 前面
  *
- *
  * 1. std::memory_order_seq_cst: 原子变量的默认内存序
  *  x.store(1) 等同于 x.store(1, std::memory_order_seq_cst)
  *

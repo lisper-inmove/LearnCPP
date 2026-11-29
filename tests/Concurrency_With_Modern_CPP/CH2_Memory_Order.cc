@@ -26,11 +26,6 @@
  *    从而(1)与(4)形成 happens-before
  * 3. memory_order_acq_rel: 读-改-写。当一个操作既要消费别人发布的数据，又要发布数据给别人时
  *
- *  std::atomic<int> stage_(0);
- *  int shared_data = 0;
- *  void workerA() {
- *
- *  }
  * */
 #include "tester.h"
 #include <atomic>
